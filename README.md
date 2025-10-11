@@ -1,6 +1,6 @@
 # Skin Cancer Classification - HAMVisionNet
 
-![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-Proprietary-green) ![Accuracy](https://img.shields.io/badge/Accuracy-93%25-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-Proprietary-green) ![Accuracy](https://img.shields.io/badge/Accuracy-95%25-brightgreen)
 
 This repository contains **two complete implementations** of a **skin lesion classification pipeline** using the **HAM10000 dataset**: one in **TensorFlow 2.20** and one in **PyTorch 2.8.0**.  
 
