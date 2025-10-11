@@ -1,6 +1,6 @@
 # Skin Cancer Classification - HAMVisionNet
 
-![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-Proprietary-green)
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-Proprietary-green) ![Accuracy](https://img.shields.io/badge/Accuracy-93%25-brightgreen)
 
 This repository contains **two complete implementations** of a **skin lesion classification pipeline** using the **HAM10000 dataset**: one in **TensorFlow 2.20** and one in **PyTorch 2.8.0**.  
 
@@ -22,7 +22,7 @@ HAMVisionNet/
 ## 📌 Dataset
 
 We used the **Skin Cancer 10000 (HAM10000) dataset** from Kaggle:  
-[https://www.kaggle.com/datasets/ahmedmbarekprime/skin-cancer-10000](https://www.kaggle.com/datasets/ahmedmbarekprime/skin-cancer-10000)
+[Open Kaggle Dataset](https://www.kaggle.com/datasets/ahmedmbarekprime/skin-cancer-10000)
 
 - The notebooks include preprocessing, class balancing, and augmentation.  
 - Both pipelines use identical preprocessing and image sizes (300×300).  
@@ -31,7 +31,7 @@ We used the **Skin Cancer 10000 (HAM10000) dataset** from Kaggle:
 
 ## 🚀 Releases
 
-You can download the **pre-trained models** from the **Releases** page:
+You can download the **pre-trained models** from the [**Releases**](https://github.com/ahmedmbarektorjmen/HAMVisionNet/releases) page:
 
 | Framework     | File Name                       |
 |---------------|---------------------------------|
@@ -115,4 +115,4 @@ print("✅ TensorFlow model loaded successfully!")
 Both models are ready for evaluation or inference immediately after loading.
 
 ## 📜 License
-This project is licensed under my proprietary License — see the LICENSE file for details.
+This project is licensed under my proprietary License — see the [**LICENSE**](https://github.com/ahmedmbarektorjmen/HAMVisionNet/blob/main/LICENSE) file for details.
