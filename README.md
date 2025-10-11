@@ -1,6 +1,6 @@
 # Skin Cancer Classification - HAMVisionNet
 
-![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-orange) ![PyTorch](https://img.shields.io/badge/PyTorch-2.8.0-red) ![License](https://img.shields.io/badge/License-Proprietary-green)
 
 This repository contains **two complete implementations** of a **skin lesion classification pipeline** using the **HAM10000 dataset**: one in **TensorFlow 2.20** and one in **PyTorch 2.8.0**.  
 
@@ -9,15 +9,13 @@ Both implementations handle class imbalance, data augmentation, and provide mode
 ---
 
 ## 📁 Repository Structure
-
+```yaml
 HAMVisionNet/
 ├── LICENSE
 ├── README.md
 ├── pytorch_hamvisionnet.ipynb # Full PyTorch 2.8.0 pipeline
 ├── tensorflow_hamvisionnet.ipynb # Full TensorFlow 2.20 pipeline
-
-yaml
-Copy code
+```
 
 ---
 
@@ -37,8 +35,8 @@ You can download the **pre-trained models** from the **Releases** page:
 
 | Framework     | File Name                       |
 |---------------|---------------------------------|
-| PyTorch 2.8.0 | `skin_cancer_pytorch.pth`       |
-| TensorFlow 2.20 | `skin_cancer_tf.keras`        |
+| PyTorch 2.8.0 | `skin_cancer.pth`       |
+| TensorFlow 2.20 | `skin_cancer.keras`        |
 
 ---
 
@@ -94,9 +92,11 @@ model.load_state_dict(checkpoint['model_state_dict'])
 model.eval()
 
 print("✅ PyTorch model loaded successfully!")
-TensorFlow 2.20
-python
-Copy code
+```
+
+
+### TensorFlow 2.20
+```python
 import tensorflow as tf
 from tensorflow.keras.models import load_model
 
@@ -111,7 +111,8 @@ print("✅ TensorFlow model loaded successfully!")
 # img_array = tf.keras.utils.img_to_array(img)[tf.newaxis, ...] / 255.0
 # predictions = model.predict(img_array)
 # print(predictions)
+```
 Both models are ready for evaluation or inference immediately after loading.
 
-📜 License
-This project is licensed under the MIT License — see the LICENSE file for details.
+## 📜 License
+This project is licensed under my proprietary License — see the LICENSE file for details.
